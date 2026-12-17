@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Maxy's Systems | Software Práctico para Emprendedores</title>
+    <link rel="icon" type="image/png" href="logo_ms.png">
     <style>
         :root {
             --bg-main: #0D0F1A;
@@ -42,7 +43,7 @@
             position: sticky;
             top: 0;
             z-index: 100;
-            padding: 1rem 5%;
+            padding: 0.9rem 5%;
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -56,14 +57,10 @@
             color: var(--text-main);
         }
 
-        .brand-badge {
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            color: #fff;
-            font-weight: 800;
-            padding: 6px 12px;
-            border-radius: 8px;
-            font-size: 1.1rem;
-            letter-spacing: 1px;
+        .brand-logo {
+            width: 44px;
+            height: 44px;
+            object-fit: contain;
         }
 
         .brand-name {
@@ -89,9 +86,17 @@
 
         .hero {
             text-align: center;
-            padding: 5rem 5% 4rem;
+            padding: 4.5rem 5% 4rem;
             max-width: 900px;
             margin: 0 auto;
+        }
+
+        .hero-logo {
+            width: 115px;
+            height: 115px;
+            object-fit: contain;
+            margin-bottom: 1.2rem;
+            filter: drop-shadow(0 10px 25px rgba(108, 92, 231, 0.35));
         }
 
         .pill {
@@ -103,7 +108,7 @@
             border-radius: 50px;
             font-size: 0.9rem;
             font-weight: 600;
-            margin-bottom: 1.5rem;
+            margin-bottom: 1.2rem;
         }
 
         .hero h1 {
@@ -356,7 +361,7 @@
 
     <header>
         <a href="#" class="brand">
-            <div class="brand-badge">M.S</div>
+            <img src="logo_ms.png" alt="Logo Maxy's Systems" class="brand-logo">
             <div class="brand-name">Maxy's <span>Systems</span></div>
         </a>
         <nav>
@@ -367,6 +372,7 @@
     </header>
 
     <section class="hero">
+        <img src="logo_ms.png" alt="Maxy's Systems" class="hero-logo"><br>
         <span class="pill">Software para Windows • Sin Mensualidades</span>
         <h1>Herramientas simples y potentes para ordenar tu emprendimiento</h1>
         <p>Desarrollamos programas rápidos, fáciles de usar y sin pagos mensuales eternos. Compra una vez, instálalo en tu computador y controla tus ventas sin depender de internet.</p>
@@ -423,7 +429,7 @@
             <div class="step-card">
                 <div class="step-num">3</div>
                 <h3>Instala y comienza</h3>
-                <p>Recibes el instalador oficial para Windows (`Instalador_AMP.exe`), lo abres con doble clic y queda listo para usar de por vida.</p>
+                <p>Recibes el instalador oficial para Windows (Instalador_AMP.exe), lo abres con doble clic y queda listo para usar de por vida.</p>
             </div>
         </div>
     </section>
