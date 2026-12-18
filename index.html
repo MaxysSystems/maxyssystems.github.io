@@ -172,6 +172,11 @@
             gap: 2.5rem;
             align-items: center;
             box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            margin-bottom: 2.5rem;
+        }
+
+        .product-showcase:last-child {
+            margin-bottom: 0;
         }
 
         @media (max-width: 820px) {
@@ -194,6 +199,10 @@
             letter-spacing: 1px;
             margin-bottom: 0.5rem;
             display: block;
+        }
+
+        .product-tag.new-tag {
+            color: var(--secondary);
         }
 
         .product-info h2 {
@@ -375,7 +384,7 @@
             <div class="brand-name">Maxy's <span>Systems</span></div>
         </a>
         <nav>
-            <a href="#producto">A.M.P</a>
+            <a href="#productos">Programas</a>
             <a href="#como-funciona">Cómo comprar</a>
             <a href="#faq">Preguntas</a>
             <a href="#contacto">Contacto</a>
@@ -386,14 +395,18 @@
         <img src="logo_ms.png" alt="Maxy's Systems" class="hero-logo"><br>
         <span class="pill">Software para Windows • Sin Mensualidades</span>
         <h1>Herramientas simples y potentes para ordenar tu emprendimiento</h1>
-        <p>Desarrollamos programas rápidos, fáciles de usar y sin pagos mensuales eternos. Compra una vez, instálalo en tu computador y controla tus ventas sin depender de internet.</p>
-        <a href="#producto" class="btn-cta">Conocer A.M.P (v1.0.0)</a>
+        <p>Desarrollamos programas rápidos, fáciles de usar y sin pagos mensuales eternos. Compra una vez, instálalo en tu computador y controla tus ventas y finanzas sin depender de internet.</p>
+        <a href="#productos" class="btn-cta">Ver Programas Disponibles</a>
     </section>
 
-    <section id="producto" class="section">
+    <section id="productos" class="section">
+        <h2 class="section-title">Nuestros Programas</h2>
+        <p class="section-sub">Soluciones independientes o conectadas entre sí para potenciar tu negocio</p>
+
+        <!-- PRODUCTO 1: A.M.P -->
         <div class="product-showcase">
             <div class="product-info">
-                <span class="product-tag">Producto Destacado • Versión 1.0.0</span>
+                <span class="product-tag">Producto Destacado • Versión 1.1.0</span>
                 <h2>A.M.P — Administración de Mini Pedidos</h2>
                 <p>Olvídate de perder pedidos entre chats de WhatsApp o cuadernos desordenados. Organiza tus entregas, abonos y clientes desde un panel moderno en tu PC.</p>
                 <ul class="features-list">
@@ -421,6 +434,38 @@
                 <p class="secure-note">🔒 Pago seguro procesado por Mercado Pago. Tras pagar, envíanos tu comprobante por WhatsApp para recibir el instalador al instante.</p>
             </div>
         </div>
+
+        <!-- PRODUCTO 2: A.C.F -->
+        <div class="product-showcase">
+            <div class="product-info">
+                <span class="product-tag new-tag">Nuevo Lanzamiento • Versión 1.0.0</span>
+                <h2>A.C.F — Administrador de Control Financiero</h2>
+                <p>Lleva las cuentas claras de tu emprendimiento sin planillas complicadas. Controla ingresos, egresos, deudas por cobrar o pagar y visualiza tus balances en gráficos claros.</p>
+                <ul class="features-list">
+                    <li><span class="check">✔</span> <strong>Multimoneda configurable:</strong> Compatible con CLP, USD, ARS, MXN, EUR, PEN, COP y BRL.</li>
+                    <li><span class="check">✔</span> <strong>Caja real vs. Deudas:</strong> Registra cuentas por cobrar y pagar con abonos parciales vinculados a caja.</li>
+                    <li><span class="check">✔</span> <strong>Dashboard gráfico:</strong> Analiza tu evolución mensual, ingresos vs. egresos y distribución de gastos.</li>
+                    <li><span class="check">✔</span> <strong>Reportes Excel y PDF:</strong> Exporta informes filtrados por fechas o categorías en segundos.</li>
+                    <li><span class="check">✔</span> <strong>Integración con A.M.P:</strong> Importa tus ventas exportadas desde A.M.P sin duplicar registros.</li>
+                </ul>
+            </div>
+
+            <div class="price-box">
+                <div class="price-label">Licencia Vitalicia • Pago Único</div>
+                <div class="price-amount">$5.000 <span style="font-size: 1.2rem; color: var(--text-muted);">CLP</span></div>
+                <div class="price-note">Sin suscripciones • Instalación en Windows</div>
+
+                <a href="https://mpago.la/246PxRV" target="_blank" class="btn-buy btn-mp">
+                    💳 Pagar con Tarjeta / Webpay (Mercado Pago)
+                </a>
+
+                <a href="https://wa.me/56989822091?text=Hola%20Maxy's%20Systems,%20quiero%20comprar%20A.C.F%20(Control%20Financiero)%20por%20$5.000%20CLP%20(Transferencia%20o%20ya%20pagu%C3%A9%20por%20Mercado%20Pago)" target="_blank" class="btn-buy btn-wa">
+                    💬 Transferencia / Enviar Comprobante
+                </a>
+
+                <p class="secure-note">🔒 Pago seguro procesado por Mercado Pago. Tras pagar, envíanos tu comprobante por WhatsApp para recibir el instalador al instante.</p>
+            </div>
+        </div>
     </section>
 
     <section id="como-funciona" class="section">
@@ -440,7 +485,7 @@
             <div class="step-card">
                 <div class="step-num">3</div>
                 <h3>Instala y comienza</h3>
-                <p>Recibes el instalador oficial para Windows (Instalador_AMP.exe), lo abres con doble clic y queda listo para usar de por vida.</p>
+                <p>Recibes el instalador oficial para Windows (Instalador_AMP.exe o Instalador_ACF.exe), lo abres con doble clic y queda listo de por vida.</p>
             </div>
         </div>
     </section>
@@ -451,7 +496,7 @@
         
         <div class="faq-item">
             <h4>¿Tengo que pagar todos los meses?</h4>
-            <p>No. Pagas $5.000 CLP una sola vez y el programa es tuyo para siempre, sin cobros ocultos ni mensualidades.</p>
+            <p>No. Pagas $5.000 CLP una sola vez por cada programa y es tuyo para siempre, sin cobros ocultos ni mensualidades.</p>
         </div>
 
         <div class="faq-item">
@@ -461,7 +506,7 @@
 
         <div class="faq-item">
             <h4>¿Necesito internet para usarlo todos los días?</h4>
-            <p>No. Toda tu base de datos de clientes, productos y pedidos se guarda de forma segura en tu propio computador. Solo necesitas internet si deseas buscar actualizaciones nuevas.</p>
+            <p>No. Toda tu base de datos de clientes, productos, pedidos y finanzas se guarda de forma segura en tu propio computador. Solo necesitas internet si deseas buscar actualizaciones nuevas.</p>
         </div>
     </section>
 
